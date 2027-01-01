@@ -4,7 +4,7 @@
  
 Anti-Knurd is a mobile application built with Expo and React Native that encourages users to spend more time outdoors and reduce unnecessary screen time.
  
-The app introduces a simple accountability system: users are encouraged to go outside, physically Anti-Knurd, and take a picture as proof of their outdoor activity. Once their check-in is completed and logged, they earn access to selected applications that would otherwise remain restricted.
+The app introduces a simple accountability system: users are encouraged to go outside, physically touch grass, and take a picture as proof of their outdoor activity. Once their check-in is completed and logged, they earn access to selected applications that would otherwise remain restricted.
  
 By combining daily reminders, photo-based check-ins, activity tracking, and app restrictions, Anti-Knurd makes spending time outdoors part of a healthier digital routine.
  
